@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/36180789/README.md)
+[README.md](https://github.com/user-attachments/files/36181097/README.md)
 # 🐭 Patch Mouse ITA — Topolino e le sue Avventure
 
 ![Versione](https://img.shields.io/badge/versione-0.5-orange)
@@ -17,9 +17,8 @@ Questa patch parte dalla versione italiana ufficiale del gioco (SCES-00248) con 
 | | |
 |---|---|
 | ![Schermata del titolo](screenshots/01_titolo.png) | ![Menu principale](screenshots/02_menu.png) |
-| ![Opzioni](screenshots/03_opzioni.png) | ![Copione](screenshots/04_copione.png) |
-| ![Bonus segreto](screenshots/05_bonus_segreto.png) | ![Titolo animato](screenshots/06_titolo_fanfara.png) |
-| ![Menu pausa](screenshots/07_menu_pausa.png) | |
+| ![Opzioni](screenshots/03_opzioni.png) | ![Bonus segreto](screenshots/04_bonus_segreto.png) |
+| ![Titolo animato](screenshots/05_titolo_fanfara.png) | ![Menu pausa](screenshots/06_menu_pausa.png) |
 
 ## ✨ Cosa viene tradotto
 
