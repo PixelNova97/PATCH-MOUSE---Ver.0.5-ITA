@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/36179967/README.md)
+[README.md](https://github.com/user-attachments/files/36180789/README.md)
 # 🐭 Patch Mouse ITA — Topolino e le sue Avventure
 
 ![Versione](https://img.shields.io/badge/versione-0.5-orange)
@@ -17,9 +17,9 @@ Questa patch parte dalla versione italiana ufficiale del gioco (SCES-00248) con 
 | | |
 |---|---|
 | ![Schermata del titolo](screenshots/01_titolo.png) | ![Menu principale](screenshots/02_menu.png) |
-| ![Opzioni](screenshots/03_opzioni.png) | ![Copyright](screenshots/04_copyright.png) |
-| ![Copione](screenshots/05_copione.png) | ![Gameplay](screenshots/06_gameplay.png) |
-| ![Topolino Mania](screenshots/07_topolino_mania.png) | ![Gameplay 2](screenshots/08_gameplay2.png) |
+| ![Opzioni](screenshots/03_opzioni.png) | ![Copione](screenshots/04_copione.png) |
+| ![Bonus segreto](screenshots/05_bonus_segreto.png) | ![Titolo animato](screenshots/06_titolo_fanfara.png) |
+| ![Menu pausa](screenshots/07_menu_pausa.png) | |
 
 ## ✨ Cosa viene tradotto
 
@@ -48,9 +48,9 @@ Questa patch parte dalla versione italiana ufficiale del gioco (SCES-00248) con 
    - `<nome>_ITA.bin`
    - `<nome>_ITA.cue` (con tutte le **28 tracce audio**)
    - `Patch_Mouse_IT_log.txt`
-6. Carica il file `_ITA.cue` nell'emulatore.
 
 Se esiste già un file `_ITA`, il programma chiede se sovrascriverlo. Il file di partenza viene aperto in sola lettura.
+
 
 ## 🔧 Note tecniche
 
@@ -58,13 +58,12 @@ Se esiste già un file `_ITA`, il programma chiede se sovrascriverlo. Il file di
 - Il CUE generato conserva tutte le **28 tracce audio**.
 - Il file di partenza non viene mai scritto.
 
-
 ### Checksum
 
 | File | SHA256 |
 |---|---|
-| `Patch Mouse ITA.exe` | `8F70F75390270890C55A4911DE95549D975F965912325048129F6FBFD29A5220` |
-| BIN prodotto `<nome>_ITA.bin` | `3757A4DF3BFBDFD5600857D3B14B8226FA00DCB915E074493AE58DE0BF8A530D` |
+| `Patch Mouse ITA.exe` | `7D07947B0BCA19E6199CD142FA58E79A845D0BFDD904C71C17C5D513934FA7D4` |
+| BIN prodotto `<nome>_ITA.bin` | `ADA7C55A4EF7EED09FA64711718C2111F97A619908B7712DCE3F30B8D4C215AF` |
 | EXE originale `SCES_002.48` | `70D9035CAB6659C62C6D0D5254B5F82F1E6D8DF84BB3AA54C78CBA36BCE1B8F1` |
 
 ## 👥 Crediti
